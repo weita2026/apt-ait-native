@@ -280,6 +280,25 @@ Homepage: https://github.com/weita2026/ait-native
 Description: Language-neutral native AIT CLI and runner with an inactive self-hosted server
  Built from an immutable AIT family dossier without starting services.
 
+Package: ait-native
+Version: 1.2.1
+Architecture: amd64
+Maintainer: AIT maintainers <weita2026@users.noreply.github.com>
+Installed-Size: 64145
+Depends: libc6 (>= 2.35)
+Breaks: ait-runner (<< 1.2.1)
+Replaces: ait-runner (<< 1.2.1)
+Filename: pool/main/a/ait-native/ait-native_1.2.1_amd64.deb
+Size: 21635790
+MD5sum: 65e3ec6f05aa13938e7b4d8dcc2382fe
+SHA1: 26480776ad92662e6a28cffd9c76c235ad3a06ee
+SHA256: def1da52f2a6ff5534a02efdb94aa7f31b6e22cfc181d72ece6fdbd8e78fda73
+Section: devel
+Priority: optional
+Homepage: https://github.com/weita2026/ait-native
+Description: Language-neutral native AIT CLI and runner with an inactive self-hosted server
+ Built from an immutable AIT family dossier without starting services.
+
 Package: ait-runner
 Version: 1.0.0
 Architecture: amd64
@@ -546,6 +565,23 @@ Size: 49932
 MD5sum: 01055f0b563c39857618d8a28b872057
 SHA1: 9f12433a3d3a49a350ca0d1d29154874a4be71f4
 SHA256: 75aeadb7082ec498da83b2b9af8a22e12dee5131579a0435a3ffbb16d1b1d5bc
+Section: devel
+Priority: optional
+Homepage: https://github.com/weita2026/ait-native
+Description: Transition alias for the AIT runner bundled by ait-native
+ Built from an immutable AIT family dossier without starting services.
+
+Package: ait-runner
+Version: 1.2.1
+Architecture: amd64
+Maintainer: AIT maintainers <weita2026@users.noreply.github.com>
+Installed-Size: 529
+Depends: ait-native (= 1.2.1), libc6 (>= 2.35)
+Filename: pool/main/a/ait-runner/ait-runner_1.2.1_amd64.deb
+Size: 73982
+MD5sum: 79674d1f5794d639ac37333dde5773ea
+SHA1: 583e82dc8526da88af8921d71aef4c902f3a86bc
+SHA256: cc8290098dd1a823629ab5bdf5a7ac24afa64f71e12b3fb2703a23d1419346ae
 Section: devel
 Priority: optional
 Homepage: https://github.com/weita2026/ait-native

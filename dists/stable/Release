@@ -2,22 +2,22 @@ Origin: AIT Native
 Label: AIT Native
 Suite: stable
 Codename: stable
-Date: Sun, 01 Nov 2026 16:21:43 +0000
+Date: Fri, 04 Dec 2026 12:39:37 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Signed AIT Native release candidate repository
 MD5Sum:
- d03125a04fcdbb0c9fd98b6ee0e17e19            20538 main/binary-amd64/Packages
- 2f31f2a4757f52387c8774f87df0841d             3920 main/binary-amd64/Packages.gz
- 6d400d271df5689a1a4c21950f174f02            20538 main/binary-arm64/Packages
- 5018128dc587b2f418f5e5950f59867e             3914 main/binary-arm64/Packages.gz
+ 8479b313ed3cf99e3c02f3aa4f51329d            21898 main/binary-amd64/Packages
+ e403f4d94f30694d0296ec16d634755c             4174 main/binary-amd64/Packages.gz
+ 13bdb2e08d0148b95d72eec7ff296488            21898 main/binary-arm64/Packages
+ 39d60a321efdb5d7c525753e1b88aa77             4165 main/binary-arm64/Packages.gz
 SHA1:
- 764930c561c85b30ef91dc5bc230b74cff18a29f            20538 main/binary-amd64/Packages
- 1174764b8963c77878cb0ee25a9202795ddeaca1             3920 main/binary-amd64/Packages.gz
- 289b9a9b63c06eb74540eb2de63d11022fd3de61            20538 main/binary-arm64/Packages
- 35ca48ba14b474969f09653efdb341ae6a6ce05b             3914 main/binary-arm64/Packages.gz
+ 329a2b04d8f8d117845eeb78466864a055e6bf51            21898 main/binary-amd64/Packages
+ 4699e3351cb2501e9002c090a21876d566485925             4174 main/binary-amd64/Packages.gz
+ 9c28070fd100f9aff76597713ac06d760bcc91fb            21898 main/binary-arm64/Packages
+ 7d57b6ecff227cc6e67f216e1378b7bd33ec0f1f             4165 main/binary-arm64/Packages.gz
 SHA256:
- 14da86354d7057d2623509c33a90dd4bc5060886889c4f97bba29ca01cee4792            20538 main/binary-amd64/Packages
- 0deb927eb55bb40c3032bdb2b1bce4d22431bc566f7afcb22b7342b8df0e491c             3920 main/binary-amd64/Packages.gz
- 9b89125067f718713464520d257f67f32b547e23e4996547355b0bbc013b8917            20538 main/binary-arm64/Packages
- 6d6ae233ee8cd616c880f1260e9e5d17e63a8500789c7d84e8e1e0d7bd1bae75             3914 main/binary-arm64/Packages.gz
+ 4249123dbf4dbdf5140b7f3f729bf644129782df6c59eb42c830b0ba779be421            21898 main/binary-amd64/Packages
+ 8863d20d2172a36b23936116045846ec1852329c2c63f7623f0c6bb78b492ff7             4174 main/binary-amd64/Packages.gz
+ d81359b84be5c0793d543d1002f4ebab6173458e69c38afe72b5c584413d29a2            21898 main/binary-arm64/Packages
+ b6347e0030b1877c18fce9017a83f53eb53cc82c20d153c312edd986fb364ad7             4165 main/binary-arm64/Packages.gz
