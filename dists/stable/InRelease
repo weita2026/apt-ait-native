@@ -5,36 +5,36 @@ Origin: AIT Native
 Label: AIT Native
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 12:39:37 +0000
+Date: Mon, 07 Dec 2026 23:13:37 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Signed AIT Native release candidate repository
 MD5Sum:
- 8479b313ed3cf99e3c02f3aa4f51329d            21898 main/binary-amd64/Packages
- e403f4d94f30694d0296ec16d634755c             4174 main/binary-amd64/Packages.gz
- 13bdb2e08d0148b95d72eec7ff296488            21898 main/binary-arm64/Packages
- 39d60a321efdb5d7c525753e1b88aa77             4165 main/binary-arm64/Packages.gz
+ a9e42b0c050f5229f454b64849a83329            23258 main/binary-amd64/Packages
+ cc97ca9039960af100dd3e2a68bd034c             4396 main/binary-amd64/Packages.gz
+ cbe88efb7864e35f9daaa91f772547f2            23258 main/binary-arm64/Packages
+ 4a547f0c6344aa3a78f9cca5c0d8d56b             4382 main/binary-arm64/Packages.gz
 SHA1:
- 329a2b04d8f8d117845eeb78466864a055e6bf51            21898 main/binary-amd64/Packages
- 4699e3351cb2501e9002c090a21876d566485925             4174 main/binary-amd64/Packages.gz
- 9c28070fd100f9aff76597713ac06d760bcc91fb            21898 main/binary-arm64/Packages
- 7d57b6ecff227cc6e67f216e1378b7bd33ec0f1f             4165 main/binary-arm64/Packages.gz
+ 36ecd05c99cae6d7dd5e86f086a3783b7cff9588            23258 main/binary-amd64/Packages
+ c7a2828a436ab0c1d30d6fda03fc822ddc841690             4396 main/binary-amd64/Packages.gz
+ b1e74af8e050935fac54932b3c7e158e922a15f9            23258 main/binary-arm64/Packages
+ a8f8f4d8b58458c417cb69e426f2ff94f88f58bb             4382 main/binary-arm64/Packages.gz
 SHA256:
- 4249123dbf4dbdf5140b7f3f729bf644129782df6c59eb42c830b0ba779be421            21898 main/binary-amd64/Packages
- 8863d20d2172a36b23936116045846ec1852329c2c63f7623f0c6bb78b492ff7             4174 main/binary-amd64/Packages.gz
- d81359b84be5c0793d543d1002f4ebab6173458e69c38afe72b5c584413d29a2            21898 main/binary-arm64/Packages
- b6347e0030b1877c18fce9017a83f53eb53cc82c20d153c312edd986fb364ad7             4165 main/binary-arm64/Packages.gz
+ 6357c5a924ed4838b291b68742beba981136dd384a6b2e74cd94714169150948            23258 main/binary-amd64/Packages
+ f573a91d52beb5c019cb362b669ddab83d2aaf04ef947967e6db1d05f0cd58f6             4396 main/binary-amd64/Packages.gz
+ 6e5a139219f739bd76fff983b3d3f657d96709bbc7c7e9c50b315ed17b997ae2            23258 main/binary-arm64/Packages
+ c40132b23cca198a362a2992d3722b79b232369f97376b75e2a8351e1bcd328c             4382 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEE86Q+UatzrVgK3kNjTYSxa6iLyb0FAmsTSN4ACgkQTYSxa6iL
-yb1kiQwAj6BU8T6h+XqkM4v2rIayhQ1/+sO47q5ajmHsZ+XQ1rvmkIiv6M9HWBSX
-gT+0WJgDKMbiVJyU/qftTUsjNuCj7G4HbajrNXvPsrLgxWQN/FZOUFqI1ymCOIxt
-XO6YyeGTuOBErbBHwQYno77vaWm6i6khTInT87d5AGwBoO5xoqUafDYhQn3ZnkJL
-udG2TPopch69kjQCvD2n8CIEENtd8B6yanRnGL12QoOr1urY2ntqli9Ohx+ucNXN
-11dhjk6p9rjMZSk77q4a4h/Dnk5YpMJqZBxsWcmGfcqRLkclfFuCyKf/ZlqKh0o+
-ZfwIu7wr0M3IDg/isTCIVsGEX3Mfb9tmyJoQ8sQThNHDJkSt3eNpQ9M5dGODqAdX
-E5QZyWwGBSfyyntFrQtKknGOOaMLThON90p7ZtpzbQ7Cy0bPuGPenvu1QQowhKAg
-n35AvYAt/hFM/PP2wug+4W88ZqrNdzAupKXhBg2TPtv5styBG4kEDb4PeIGPLSs/
-GTQeq/qI
-=7v4k
+iQGzBAEBCAAdFiEE86Q+UatzrVgK3kNjTYSxa6iLyb0FAmsYDc8ACgkQTYSxa6iL
+yb0ubAv/RR62Gkge8njxKbkcvDkLVi0RDIOsaO8Ne9AqMPitMG5o/39iIdJ44KQN
+YprXpFP7rXqEdg+0gCfUtn5T3kTh5UynHxXbQ+l2Zik2soBA1+wtXOFIaOUWt0Mh
+VOCUYe2aeMcpWLPovaqceRyVzfKydxrWR7RvST6DrN6F4kTXx3CMHtu/x8U05wkF
+Bs86ZwsppE+wugjeByosoZje0uYuNd6Ug9ZRLzWWCgJGTFfN41ON3DVmmoVyR0TA
+M9xSAfUsg7DDtgjRLBb0ghzkXB6RskYzEoiNqKfcKm9h3NmrYeQVO18ktobR6qWO
+/RkCh8a0gyx9E3lE9HPKQPvBJrj6/37qvMiP95MrmnJ1BZ5XcT/sqC7cl0NeepWf
+B9A72z+Etp1ndLVPN3Q3EzNCG17g6xreYDykLFmTrHtSU92iiGnc/pnydlW2JTcY
+uT/AHyEqEXHdjiFQsUjJzpymxz9Z5/SBlRJbRCMVZkRnk+9DFSwyD1jOvTd5YOOP
+3EFxYMwk
+=mmuT
 -----END PGP SIGNATURE-----
